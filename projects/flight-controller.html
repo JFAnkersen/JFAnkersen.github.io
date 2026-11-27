@@ -33,21 +33,21 @@
       <li>STM32</li><li>C</li><li>PID</li><li>KiCad</li><li>DroneCAN</li><li>GPS</li><li>Telemetry</li>
     </ul>
 
-    <figure class="hero-figure">
-      <a href="../img/flight-controller/fc-photo.jpg">
-        <img src="../img/flight-controller/fc-photo.jpg" alt="The assembled Universal Quad Controller Rev1 board">
-      </a>
-      <figcaption>Universal Quad Controller Rev1, assembled.</figcaption>
-    </figure>
-
-    <!-- Video: when there is one, add this block (replace VIDEO_ID with the 11 characters
-         after "watch?v=" or "youtu.be/" in the link):
-    <div class="video">
-      <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
-              title="Flight controller demo" allowfullscreen
-              allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"></iframe>
+    <!-- Video picker: one button per video. data-video = the 11 characters after "watch?v=",
+         "youtu.be/" or "shorts/". Add data-tall to a button for a vertical video (YouTube Shorts).
+         The first button's video is shown when the page opens. js/video-picker.js swaps the video. -->
+    <div class="video-picker">
+      <div class="video-tabs" role="tablist" aria-label="Choose a video">
+        <button type="button" role="tab" data-video="UeO1raALnfA" aria-selected="true">Flight on the 3D-printed frame</button>
+        <button type="button" role="tab" data-video="6NcZ34G_JlA">Bench app &amp; tuning</button>
+        <button type="button" role="tab" data-video="IIam9DMzjF8" data-tall>Assembly</button>
+      </div>
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/UeO1raALnfA?rel=0"
+                title="Flight controller video" allowfullscreen
+                allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
     </div>
-    -->
 
     <dl class="specs">
       <div><dt>Board</dt><dd>Universal Quad Controller Rev1</dd></div>
@@ -229,5 +229,6 @@
   </footer>
 
   <script src="../js/slideshow.js"></script>
+  <script src="../js/video-picker.js"></script>
 </body>
 </html>

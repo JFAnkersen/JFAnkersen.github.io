@@ -60,6 +60,7 @@ css/style.css              All styling. Colors are CSS variables in :root (+ dar
 js/projects.js             ← THE PROJECT LIST. Most content changes happen here
 js/main.js                 Builds the featured project, filter buttons and cards from projects.js
 js/slideshow.js            Adds arrows + dots to every .slideshow on a project page
+js/video-picker.js         Video buttons above one YouTube player (.video-picker); data-tall = vertical Short
 projects/<name>.html       One page per project (flight-controller.html is the template)
 img/frontpage/             Images for the front page (hero, about, etc.)
 img/<project>/             One image folder per project, named like its page (img/flight-controller/)
@@ -153,6 +154,9 @@ GitHub Pages allows about 1 GB in total and 100 MB per file, and git keeps delet
   is a self-hosted short MP4 loop (ffmpeg is installed on this PC); he'd need to export the video
   from Shotcut first (his Videos folder only has `.mlt` project files).
   Box 2 under the featured project is the 3D-printed frame (`frame-base.png`).
+  The top of the project page is a video picker (replaced the hero photo, which is still in the
+  slideshow): "Flight on the 3D-printed frame" (UeO1raALnfA, same as the front page),
+  "Bench app & tuning" (6NcZ34G_JlA, 4:3) and "Assembly" (Short IIam9DMzjF8, vertical).
   The project page has dashed `.todo` paragraphs where his own text is still missing
   (bench app, results, lessons). Idea, flight controller (PX4-inspired, STM32H743VIT6, spec bullets),
   PDB and 3D-print texts are his own. ESC protocol (PWM/OneShot/DShot) is still unknown, so it's left out.

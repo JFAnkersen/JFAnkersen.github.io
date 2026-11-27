@@ -361,6 +361,34 @@ img { max-width: 100%; display: block; }
 }
 .video iframe { width: 100%; height: 100%; border: 0; }
 
+/* Video picker: buttons above one player. A vertical video (Short) gets a tall, centred frame */
+.video-picker { margin: 8px 0 24px; }
+.video-picker .video { margin: 12px 0 0; }
+.video-picker .video.tall {
+  aspect-ratio: 9 / 16;
+  height: min(70vh, 640px);
+  margin-left: auto;
+  margin-right: auto;
+}
+.video-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.video-tabs button {
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 7px 15px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+}
+.video-tabs button:hover { color: var(--text); border-color: var(--accent); }
+.video-tabs button[aria-selected="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
 /* ---------- Project page ---------- */
 .project-page { padding-top: 48px; padding-bottom: 64px; max-width: 860px; }
 .project-page h1 { font-size: clamp(2rem, 4.5vw, 2.8rem); letter-spacing: -0.03em; margin: 8px 0 12px; }
