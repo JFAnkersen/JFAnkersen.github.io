@@ -175,11 +175,12 @@ GitHub Pages allows about 1 GB in total and 100 MB per file, and git keeps delet
 - Full-size originals of his photos are kept in `img/<project>/originals/`, which is git-ignored.
   Put scaled copies with clean names next to it.
 - `img/frontpage/` is still empty.
-- The example placeholder cards are gone. They were replaced by two real professional projects without
-  pages or images: "Blade Test Campaign" (project owner) and "Test Rig Specifications" (test machines,
-  control systems, database), both in the new category `testing` = "Test engineering".
+- The example placeholder cards are gone. They were replaced by three real professional projects without
+  pages or images: "Blade Test Campaign" (project owner), "Test Rig Specifications" (test machines,
+  control systems, database) and "Blade Test Database & Reporting Tool" (owner of the database
+  interface, data treatment and reporting tool), all in the new category `testing` = "Test engineering".
 - Homelab/professional labels (confirmed by him): Flight Controller, Blade simulator, Optimizer and
-  Floor Heater = homelab; Blade Test Campaign and Test Rig Specifications = professional.
+  Floor Heater = homelab; the three blade-test work projects = professional.
 - The About section and its menu links were removed at his request (front page + project page).
 - "Learnings" (his text) and "Key changes for a new revision" are on the project page. The Rev2
   bullets come from his KiCad project `Documents\KiCad\9.0\projects\Quad_Rev2\Rev2_changes.csv`.

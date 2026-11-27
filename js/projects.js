@@ -115,4 +115,15 @@ const PROJECTS = [
     repo: "",
     featured: false,
   },
+  {
+    title: "Blade Test Database & Reporting Tool",
+    context: "professional",
+    summary: "Owner of the blade test database interface and the tool for data treatment and reporting.",
+    category: "testing",
+    tags: ["Tool owner", "Database", "Data treatment", "Reporting"],
+    image: "",
+    page: "",
+    repo: "",
+    featured: false,
+  },
 ];
