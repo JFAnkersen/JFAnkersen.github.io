@@ -23,6 +23,13 @@ function tagsHtml(tags) {
   return `<ul class="tags">${tags.map(t => `<li>${escapeHtml(t)}</li>`).join("")}</ul>`;
 }
 
+// Coloured "Professional" / "Homelab" label
+function contextHtml(p) {
+  return p.context
+    ? `<span class="context context-${p.context}">${escapeHtml(CONTEXTS[p.context] || p.context)}</span>`
+    : "";
+}
+
 function cardHtml(p) {
   const label = CATEGORIES[p.category] || p.category;
   const videoId = youtubeId(p.video);
@@ -41,7 +48,7 @@ function cardHtml(p) {
     <article class="card" data-category="${p.category}">
       <div class="card-media">${image}</div>
       <div class="card-body">
-        <p class="card-cat">${escapeHtml(label)}</p>
+        <div class="card-meta">${contextHtml(p)}<p class="card-cat">${escapeHtml(label)}</p></div>
         <h3>${escapeHtml(p.title)}</h3>
         <p>${escapeHtml(p.summary)}</p>
         ${tagsHtml(p.tags)}
@@ -83,6 +90,7 @@ function renderFeatured() {
   featured.innerHTML = `
     <div class="featured-media">${media}</div>
     <div class="featured-body">
+      ${contextHtml(p)}
       <h2>${escapeHtml(p.title)}</h2>
       <p class="lead">${escapeHtml(p.summary)}</p>
       ${tagsHtml(p.tags)}

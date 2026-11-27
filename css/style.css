@@ -315,8 +315,31 @@ img { max-width: 100%; display: block; }
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--accent);
-  margin-bottom: 4px;
+  margin: 0;
 }
+.card-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; }
+
+/* "Professional" / "Homelab" label on cards and the featured project */
+.context {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1px solid;
+}
+.context-professional {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+}
+.context-homelab {
+  color: color-mix(in srgb, var(--accent-2) 70%, var(--text));
+  background: color-mix(in srgb, var(--accent-2) 12%, transparent);
+  border-color: color-mix(in srgb, var(--accent-2) 40%, transparent);
+}
+.featured-body .context { margin-bottom: 10px; }
 
 .tags {
   list-style: none;

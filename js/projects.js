@@ -2,6 +2,8 @@
 // All projects live here. To add a project, copy one block and
 // change the fields. The site builds cards and filters from this.
 //
+//   context  : "professional" (work / industrial) or "homelab" (own hobby
+//              project). Shown as a coloured label on the card
 //   category : must be one of the keys in CATEGORIES below
 //   tags     : free text, shown as small labels on the card
 //   image    : path to an image in the project's own img folder,
@@ -20,10 +22,16 @@
 //              Each part has an image (or an icon), a title and a text
 // ------------------------------------------------------------
 
+const CONTEXTS = {
+  professional: "Professional",
+  homelab:      "Homelab",
+};
+
 const CATEGORIES = {
   embedded:  "Embedded & firmware",
   pcb:       "Electronics & PCB",
   control:   "Modelling & control",
+  testing:   "Test engineering",
   software:  "Automation & software",
   household: "Household appliances",
   other:     "Other",
@@ -32,6 +40,7 @@ const CATEGORIES = {
 const PROJECTS = [
   {
     title: "Flight Controller",
+    context: "homelab",
     summary: "A complete quadcopter system built from scratch: a custom STM32 flight controller, a matching power distribution board and a bench app for setup and live telemetry.",
     category: "embedded",
     tags: ["STM32", "C", "PID", "KiCad", "DroneCAN", "GPS", "Telemetry"],
@@ -50,6 +59,7 @@ const PROJECTS = [
   },
   {
     title: "Blade Fatigue Test Simulator",
+    context: "homelab",
     summary: "Interactive simulator of a resonant fatigue test of a wind turbine blade: natural modes, deflection, bending moments and exciter power, running live in the browser.",
     category: "control",
     tags: ["Structural dynamics", "FEM", "Modal analysis", "JavaScript", "MATLAB"],
@@ -61,6 +71,7 @@ const PROJECTS = [
   },
   {
     title: "Fatigue Test Acceleration Optimizer",
+    context: "homelab",
     summary: "Shortens a blade fatigue test with a glass-fibre spring under the blade: finds the spring, tunes the clamp masses and writes a workshop spec for the beam.",
     category: "control",
     tags: ["Optimisation", "FEM", "Composites", "Fatigue testing", "JavaScript"],
@@ -72,6 +83,7 @@ const PROJECTS = [
   },
   {
     title: "Retro AC Valve Floor Heater",
+    context: "homelab",
     summary: "8-channel floor heating controller that drives existing 230 V AC valves and the pump, with one knob per room.",
     category: "household",
     tags: ["Arduino", "230 VAC", "Triac", "PCB", "3D printing"],
@@ -82,30 +94,22 @@ const PROJECTS = [
     featured: false,
   },
   {
-    title: "Optimizer",
-    summary: "Numerical optimization tool for tuning model parameters against measured data.",
-    category: "control",
-    tags: ["Python", "Optimization", "Modelling"],
+    title: "Blade Test Campaign",
+    context: "professional",
+    summary: "Project owner of a blade test campaign: planning the operations, operating the test machinery and controls, and holding status meetings with the customer.",
+    category: "testing",
+    tags: ["Project owner", "Test operations", "Controls", "Customer"],
     image: "",
     page: "",
     repo: "",
     featured: false,
   },
   {
-    title: "Dynamic system model",
-    summary: "Mathematical model and simulation of a dynamic system used for controller design.",
-    category: "control",
-    tags: ["MATLAB", "Simulation", "State space"],
-    image: "",
-    page: "",
-    repo: "",
-    featured: false,
-  },
-  {
-    title: "Automation script",
-    summary: "Tool that automates a repetitive workflow. Replace with your own project.",
-    category: "software",
-    tags: ["Python", "Automation"],
+    title: "Test Rig Specifications",
+    context: "professional",
+    summary: "Ongoing specification work for test machines, control systems and the test database.",
+    category: "testing",
+    tags: ["Specifications", "Test machines", "Control systems", "Database"],
     image: "",
     page: "",
     repo: "",

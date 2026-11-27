@@ -96,6 +96,7 @@ Each project is one object in `PROJECTS`:
 | Field | Meaning |
 |---|---|
 | `title`, `summary` | Card title and one- or two-sentence description |
+| `context` | `"professional"` (work / industrial) or `"homelab"` (own hobby project). Shown as a coloured label on the card and featured block. Every project must have one |
 | `category` | A key from `CATEGORIES` (embedded, pcb, control, software, other). Filter buttons only appear for categories in use |
 | `tags` | Short labels, e.g. `["STM32", "C"]` |
 | `image` | `"img/<project>/file.jpg"` or `""` |
@@ -174,8 +175,11 @@ GitHub Pages allows about 1 GB in total and 100 MB per file, and git keeps delet
 - Full-size originals of his photos are kept in `img/<project>/originals/`, which is git-ignored.
   Put scaled copies with clean names next to it.
 - `img/frontpage/` is still empty.
-- The other projects (Optimizer, Dynamic system model, Automation script)
-  are **example placeholders**. The Roblox example was removed at his request. Replace or remove them when he gives real projects.
+- The example placeholder cards are gone. They were replaced by two real professional projects without
+  pages or images: "Blade Test Campaign" (project owner) and "Test Rig Specifications" (test machines,
+  control systems, database), both in the new category `testing` = "Test engineering".
+- Homelab/professional labels (confirmed by him): Flight Controller, Blade simulator, Optimizer and
+  Floor Heater = homelab; Blade Test Campaign and Test Rig Specifications = professional.
 - The About section and its menu links were removed at his request (front page + project page).
 - "Learnings" (his text) and "Key changes for a new revision" are on the project page. The Rev2
   bullets come from his KiCad project `Documents\KiCad\9.0\projects\Quad_Rev2\Rev2_changes.csv`.
